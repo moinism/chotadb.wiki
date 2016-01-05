@@ -14,7 +14,6 @@ Returned when constructor is called. Has following methods:
 * `create`
 * `drop`
 * `each`
-* `each`
 * `hasCollection`
 * `on`
 
