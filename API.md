@@ -2,21 +2,21 @@ This section will contain all the details on ChotaDB API.
 
 ChotaDB has following instance types:
 
-	* `DB`
-	* `Collection`
-	* `Record`
+* `DB`
+* `Collection`
+* `Record`
 
 
 `DB`:
 
 Returned when constructor is called. Has following methods:
 
-	* `create`
-	* `drop`
-	* `each`
-	* `each`
-	* `hasCollection`
-	* `on`
+* `create`
+* `drop`
+* `each`
+* `each`
+* `hasCollection`
+* `on`
 
 Also, every collection becomes its property. For example:
 
