@@ -73,31 +73,10 @@ Return Type: `Record`
 Events Triggered: `updated`
 
 
-#### `increment`
-
-To increment any number by 1.
-
-Example Syntax:
-```javascript
-DB.Emails.each(function () {
-  this.increment('notReadForDays');
-});
-```
-
-Parameters:
-
-Name | Type | Required
---- | --- | ---
-key | *String* | Yes
-
-Return Type: `Record`
-
-Events Triggered: `updated`
-
 
 #### `increment`
 
-To increment any number by 1.
+To increment any number field by 1.
 
 Example Syntax:
 ```javascript
@@ -120,7 +99,7 @@ Events Triggered: `updated`
 
 #### `decrement`
 
-To decrement any number by 1.
+To decrement any number field by 1.
 
 Example Syntax:
 ```javascript
