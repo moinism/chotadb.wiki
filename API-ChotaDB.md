@@ -46,60 +46,60 @@ Type | Value | Syntax
 
 To create a new collection.
 
-**Syntax**:
+Example Syntax:
 ```javascript
 var Emails = DB.create('Emails');
 ```
 
-**Parameters**:
+Parameters:
 
 Name | Type | Required
 --- | --- | ---
 collectionName | *String* | Yes
 
-**Return Type**: `Collection`
+Return Type: `Collection`
 
-**Events Triggered**: `created`
+Events Triggered: `created`
 
 
 #### `select`
 
 To select a collection.
 
-**Syntax**:
+Example Syntax:
 ```javascript
 var Emails = DB.select('Emails');
 ```
 
-**Parameters**:
+Parameters:
 
 Name | Type | Required
 --- | --- | ---
 collectionName | *String* | Yes
 
-**Return Type**: `Collection`
+Return Type: `Collection`
 
-**Events Triggered**: None
+Events Triggered: None
 
 
 #### `drop`
 
 To drop a collection.
 
-**Syntax**:
+Example Syntax:
 ```javascript
 DB.drop('Test');
 ```
 
-**Parameters**:
+Parameters:
 
 Name | Type | Required
 --- | --- | ---
 collectionName | *String* | Yes
 
-**Return Type**: `ChotaDB`
+Return Type: `ChotaDB`
 
-**Events Triggered**: `dropped`
+Events Triggered: `dropped`
 
 
 #### `each`
@@ -107,42 +107,42 @@ collectionName | *String* | Yes
 To iterate over every collection in db. This method accepts a callback which is called for each collection.
 `this` inside the callback would point to `Collection`. Name of collection is passed to callback as the only parameter.
 
-**Syntax**:
+Example Syntax:
 ```javascript
 DB.each(function (colName) {
   console.log(colName, 'has', this.count(), 'records.');
 });
 ```
 
-**Parameters**:
+Parameters:
 
 Name | Type | Required
 --- | --- | ---
 callback | *Function* | Yes
 
-**Return Type**: `ChotaDB`
+Return Type: `ChotaDB`
 
-**Events Triggered**: None
+Events Triggered: None
 
 
 #### `hasCollection`
 
 To check if one collection exists.
 
-**Syntax**:
+Example Syntax:
 ```javascript
 DB.hasCollection('Emails');
 ```
 
-**Parameters**:
+Parameters:
 
 Name | Type | Required
 --- | --- | ---
 collectionName | *String* | Yes
 
-**Return Type**: `Boolean`
+Return Type: `Boolean`
 
-**Events Triggered**: None
+Events Triggered: None
 
 
 
@@ -150,30 +150,30 @@ collectionName | *String* | Yes
 
 To subscribe to events triggered by ChotaDB.
 
-**Syntax**:
+Example Syntax:
 ```javascript
 DB.on('created', function (result) {
   console.log(result.collection, 'has been created');
 });
 ```
 
-**Parameters**:
+Parameters:
 
 Name | Type | Required
 --- | --- | ---
 event | *String* | Yes
 callback | *Function* | Yes
 
-**Return Type**: `ChotaDB`
+Return Type: `ChotaDB`
 
-**Events Triggered**: None
+Events Triggered: None
 
 
 #### `match`
 
 To create regular expressions. This method is a reference to <a href='https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp' target='BLANK'>JavaScript's RegExp</a>
 
-**Syntax**:
+Example Syntax:
 ```javascript
 DB.Emails.find({
   body: DB.match('((?:http|https)(?::\\/{2}[\\w]+)(?:[\\/|\\.]?)(?:[^\\s"]*))')
@@ -183,16 +183,16 @@ DB.Emails.find({
 });
 ```
 
-**Parameters**:
+Parameters:
 
 Name | Type | Required
 --- | --- | ---
 pattern | *String* | Yes
 flags | *String* | No
 
-**Return Type**: RegExp pattern of type `Object`
+Return Type: RegExp pattern of type `Object`
 
-**Events Triggered**: None
+Events Triggered: None
 
 
 
@@ -200,13 +200,13 @@ flags | *String* | No
 
 This is a utility method to remove any garbage data that may have been created. May not be needed in usual work.
 
-**Syntax**:
+Example Syntax:
 ```javascript
 DB.repair();
 ```
 
-**Parameters**: None
+Parameters: None
 
-**Return Type**: `ChotaDB`
+Return Type: `ChotaDB`
 
-**Events Triggered**: None
+Events Triggered: None

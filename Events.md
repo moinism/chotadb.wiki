@@ -108,9 +108,9 @@ Callback object e.g.:
 
 ### Error codes
 
-* 1: When `create` is called but the name passed to it is not allowed or a collection with that name already exists.
-A collection cannot be created with the name that is either a `property` or a `method` of `ChotaDB` instance.
-* 2: When `select` is called and passed a name of collection that does not exists.
+* 1: When [`create`](https://github.com/moinism/chotadb/wiki/API-ChotaDB#create) is called but the name passed to it is not allowed or a collection with that name already exists.
+A collection cannot be created with the name that is either a `property` or a `method` of [`ChotaDB`](https://github.com/moinism/chotadb/wiki/API-ChotaDB) instance.
+* 2: When [`select`](https://github.com/moinism/chotadb/wiki/API-ChotaDB#select) is called and passed a name of collection that does not exists.
 * 3: When ChotaDB is not able to store data. Probably due to reaching browser's storage quota limits.
 
 
