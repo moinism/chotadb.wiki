@@ -30,7 +30,7 @@ e.g.:
 
 Callback to every event is passed an object related to that event.
 
-## `error`
+### `error`
 Fires when any error occurs. An object related to that event is passed to callback.
 Callback object:
 
@@ -43,7 +43,7 @@ Callback object:
 
 `code` would be an integer from [error codes](#error-codes). `reason` would be a human-friendly string explanation of error.
 
-## `created`
+### `created`
 Fired when any collection is created.
 Object passed to callback would contain the name of newly created collection.
 
@@ -55,7 +55,7 @@ Callback object:
 }
 ```
 
-## `dropped`
+### `dropped`
 Fired when any collection is dropped/deleted.
 Object passed to callback would contain the name of dropped collection.
 
@@ -67,7 +67,7 @@ Callback object:
 }
 ```
 
-## `inserted`
+### `inserted`
 Fired when a new record is inserted to any collection.
 Callback object:
 
@@ -78,7 +78,7 @@ Callback object:
 }
 ```
 
-## `updated`
+### `updated`
 Fired when a record is changed in any collection.
 Callback object:
 
@@ -93,7 +93,7 @@ Callback object:
 In this callback object, `change` is an object that contain only the newly added data in key/value format.
 `affected` is an array that contains `_id`s of the all records this change was applied to.
 
-## `removed`
+### `removed`
 Fired when a record is removed in any collection.
 Callback object e.g.:
 
@@ -106,7 +106,7 @@ Callback object e.g.:
 
 `removed` in callback object is an array that contains `_id`s of the all records that have been removed and are no longer available.
 
-### Error codes
+#### Error codes
 
 * 1: When [`create`](https://github.com/moinism/chotadb/wiki/API-ChotaDB#create) is called but the name passed to it is not allowed or a collection with that name already exists.
 A collection cannot be created with the name that is either a `property` or a `method` of [`ChotaDB`](https://github.com/moinism/chotadb/wiki/API-ChotaDB) instance.
@@ -114,7 +114,7 @@ A collection cannot be created with the name that is either a `property` or a `m
 * 3: When ChotaDB is not able to store data. Probably due to reaching browser's storage quota limits.
 
 
-### Multiple Triggers
+#### Multiple Triggers
 `inserted`, `updated` and `removed` can be fired multiple times.
 
 `inserted` would be fired multiple times if `bulkInsert` is used.
