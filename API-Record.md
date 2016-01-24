@@ -1,4 +1,6 @@
 
+## Record
+
 Available as `this` inside `each` callback on `collection`.
 
 ### Properties
