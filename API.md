@@ -6,7 +6,6 @@ ChotaDB has following instance types:
 * `Collection`
 * `Record`
 
-
 `DB`:
 
 Returned when constructor is called. Has following methods:
@@ -16,6 +15,9 @@ Returned when constructor is called. Has following methods:
 * `each`
 * `hasCollection`
 * `on`
+* `match`
+* `repair`
+* `select`
 
 Also, every collection becomes its property. For example:
 
