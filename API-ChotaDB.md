@@ -16,12 +16,43 @@ Would make a property named `Test` that would be a pointer to its `Collection`.
 
 #### `ANY`
 
+To be used when searching for records having a particular key regardless of its value. i.e: If a key exists.
+
+Example Syntax:
+```javascript
+DB.Emails.find({
+  from: DB.ANY
+});
+```
+
 Type | Value | Syntax
 --- | --- | ---
 *Infinity* | Infinity | `DB.ANY`
 
 
 #### `SORT`
+
+To sort a search result. Used in `find` options or `sort` method itself.
+
+Example Syntax:
+To get all the records in `Emails` Collection and sort them in ascending order by `name` key.
+```javascript
+DB.Emails.find({}, {
+  sort: {
+    name: DB.SORT.ASC
+  }
+});
+```
+
+Alternative Syntax:
+```javascript
+DB.Emails.find({}, {
+  sort: {
+    name: 1
+  }
+});
+```
+
 
 Type | Value | Syntax
 --- | --- | ---
@@ -148,7 +179,7 @@ Events Triggered: None
 
 #### `on`
 
-To subscribe to events triggered by ChotaDB.
+To subscribe to [events](https://github.com/moinism/chotadb/wiki/Events) triggered by ChotaDB.
 
 Example Syntax:
 ```javascript
@@ -179,7 +210,7 @@ DB.Emails.find({
   body: DB.match('((?:http|https)(?::\\/{2}[\\w]+)(?:[\\/|\\.]?)(?:[^\\s"]*))')
 })
 .each(function () {
-  console.log('This email contains one ore more URLs.');  
+  console.log('This email contains one or more URLs.');  
 });
 ```
 
