@@ -1,3 +1,7 @@
-Welcome to the ChotaDB wiki!
+This section will contain all the details on ChotaDB API.
 
-Here, you can read API documentation or guides.
+ChotaDB has following instance types:
+
+* [`ChotaDB`](https://github.com/moinism/chotadb/wiki/ChotaDB)
+* `Collection`
+* [`Record`](https://github.com/moinism/chotadb/wiki/Record)
