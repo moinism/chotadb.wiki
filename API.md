@@ -4,4 +4,4 @@ ChotaDB has following instance types:
 
 * [`ChotaDB`](https://github.com/moinism/chotadb/wiki/API-ChotaDB)
 * `Collection`
-* `Record`
+* [`Record`](https://github.com/moinism/chotadb/wiki/API-Record)
